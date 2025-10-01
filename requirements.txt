@@ -1,0 +1,12 @@
+# requirements.txt
+Flask==2.3.3
+Flask-CORS==4.0.0
+Authlib==1.2.1
+PyJWT==2.8.0
+pymongo==4.5.0
+python-dotenv==1.0.0
+requests==2.31.0
+Werkzeug==2.3.7
+cryptography==41.0.4
+dnspython==2.4.2
+anthropic==0.7.8
